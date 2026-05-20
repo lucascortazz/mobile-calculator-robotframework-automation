@@ -1,0 +1,152 @@
+# =========================
+# Robot Framework
+# =========================
+log.html
+report.html
+output.xml
+debug.log
+results/
+reports/
+screenshots/
+*.png
+
+# =========================
+# Appium
+# =========================
+appium.log
+appium-*.log
+*.tmp
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+coverage/
+.coverage
+htmlcov/
+
+# =========================
+# IDEs and Editors
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Android
+# =========================
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB
+*.apk
+*.aab
+
+# Android Studio
+.android/
+
+# Build outputs
+**/build/
+
+# =========================
+# iOS / Xcode
+# =========================
+DerivedData/
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+*.local
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# =========================
+# Misc
+# =========================
+coverage.xml
+.robotcache/
+
+# =========================
+# Apps
+# =========================
+apps/*
+!apps/.gitkeep
